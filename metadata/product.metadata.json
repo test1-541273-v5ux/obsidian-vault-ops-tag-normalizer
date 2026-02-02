@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-02-02T22:15:58.976Z",
+  "product": {
+    "slug": "vault-ops-tag-normalizer",
+    "name": "Vault Ops - Tag Normalizer",
+    "description": "Vault Ops - Tag Normalizer handles tag consistency with note save and delivers tag cleanup suggestions as inline callout.",
+    "version": "0.1.1",
+    "license": "MIT"
+  },
+  "target": {
+    "platform": "obsidian_plugin",
+    "productType": "plugin"
+  },
+  "modules": [
+    "ui_settings",
+    "storage",
+    "analytics_events"
+  ],
+  "marketplace": {
+    "pricingModel": "free",
+    "price": 0,
+    "keywords": [
+      "obsidian",
+      "vault",
+      "maintenance",
+      "writing",
+      "hygiene",
+      "productivity",
+      "pkm",
+      "knowledge",
+      "notes",
+      "ops",
+      "tag",
+      "normalizer",
+      "consistency",
+      "note",
+      "save",
+      "cleanup",
+      "suggestions",
+      "inline",
+      "callout",
+      "obsidian-plugin"
+    ]
+  },
+  "branding": {
+    "author": "YourCompany",
+    "website": "https://example.com",
+    "supportEmail": "support@example.com"
+  },
+  "adapter": {
+    "id": "obsidian_plugin",
+    "displayName": "Obsidian Community Plugin",
+    "kind": "plugin"
+  }
+}

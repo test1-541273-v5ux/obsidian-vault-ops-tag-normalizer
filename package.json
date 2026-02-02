@@ -1,0 +1,19 @@
+{
+  "name": "vault-ops-tag-normalizer",
+  "version": "0.1.1",
+  "private": true,
+  "description": "Vault Ops - Tag Normalizer handles tag consistency with note save and delivers tag cleanup suggestions as inline callout.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch",
+    "test": "node --test",
+    "package": "bash ./scripts/package.sh"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.6.7",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.2"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "primaryKeywords": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops"
+  ],
+  "secondaryKeywords": [
+    "backlinks",
+    "vault-tool",
+    "with-tool",
+    "cleanup-tool",
+    "plugin",
+    "note-tool",
+    "templates",
+    "callout-tool",
+    "consistency",
+    "analytics-events"
+  ],
+  "tags": [
+    "obsidian",
+    "vault",
+    "maintenance",
+    "writing",
+    "hygiene",
+    "productivity",
+    "pkm",
+    "knowledge",
+    "notes",
+    "ops",
+    "backlinks",
+    "vault-tool",
+    "with-tool",
+    "cleanup-tool",
+    "plugin",
+    "note-tool",
+    "templates",
+    "callout-tool",
+    "consistency",
+    "analytics-events",
+    "and",
+    "tag",
+    "note",
+    "storage"
+  ],
+  "synonyms": {
+    "consistency": [
+      "consistency-ops",
+      "consistency-workflow",
+      "consistency-tool"
+    ],
+    "analytics-events": [
+      "analytics-events-ops",
+      "analytics-events-workflow",
+      "analytics-events-tool"
+    ],
+    "and": [
+      "and-ops",
+      "and-workflow",
+      "and-tool"
+    ],
+    "knowledge": [
+      "knowledge-ops",
+      "knowledge-workflow",
+      "knowledge-tool"
+    ],
+    "tag": [
+      "tag-ops",
+      "tag-workflow",
+      "tag-tool"
+    ],
+    "note": [
+      "note-ops",
+      "note-workflow",
+      "note-tool"
+    ],
+    "storage": [
+      "storage-ops",
+      "storage-workflow",
+      "storage-tool"
+    ],
+    "as": [
+      "as-ops",
+      "as-workflow",
+      "as-tool"
+    ],
+    "notes": [
+      "documents",
+      "entries",
+      "knowledge"
+    ],
+    "productivity": [
+      "focus",
+      "efficiency",
+      "workflow"
+    ]
+  }
+}

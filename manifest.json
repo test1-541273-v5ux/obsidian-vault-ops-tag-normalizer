@@ -1,0 +1,10 @@
+{
+  "id": "vault-ops-tag-normalizer",
+  "name": "Vault Ops - Tag Normalizer",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.0",
+  "description": "Vault Ops - Tag Normalizer handles tag consistency with note save and delivers tag cleanup suggestions as inline callout.",
+  "author": "YourCompany",
+  "authorUrl": "https://example.com",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,6 @@
+/* Vault Ops - Tag Normalizer styles */
+.vault-ops-tag-normalizer-panel {
+  border: 1px solid var(--background-modifier-border);
+  padding: 12px;
+  border-radius: 8px;
+}
